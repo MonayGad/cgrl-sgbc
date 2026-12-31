@@ -92,3 +92,7 @@ The runs used Kaggle notebooks with two T4 GPUs; versions are in [configs/kaggle
 ## Attribution
 
 The SGBC idea and the experimental design are documented in the pre-registration. The LLR-BC-style baseline (M13) is adapted from Pei et al., ICLR 2026 (github.com/PeiJY/LLR-BC).
+
+## Maintainer
+
+[MonayGad](https://github.com/MonayGad)
