@@ -1,0 +1,99 @@
+# Graph regimes. Every regime is a generator + parameters + a node-count range.
+# Mean degree is held near 4 for the main families, so a change of regime is a
+# change of STRUCTURE, not of density (density is varied on purpose only in the
+# graded Stage 1 variants).
+#
+# n is drawn uniformly (integers, inclusive) from n_range for every graph.
+# Graphs with no edges are rejected and re-drawn.
+
+defaults:
+  n_range: [20, 60]
+  n_max: 60            # padding size for training / in-range evaluation
+  mean_degree: 4
+
+# ---------------------------------------------------------------- main (P1, P2, P3 anchors)
+main:
+  ER:   {generator: erdos_renyi,     params: {mean_degree: 4}}
+  BA:   {generator: barabasi_albert, params: {m: 2}}
+  WS:   {generator: watts_strogatz,  params: {k: 4, beta: 0.1}}
+  SBM:  {generator: sbm,             params: {blocks: 3, mean_degree: 4, ratio_out_in: 0.1}}
+  GRID: {generator: grid_deleted,    params: {delete_frac: 0.10}}
+
+# ---------------------------------------------------------------- Stage 1 graded within-family variants
+# Each entry: base regime (A) -> list of B regimes. Size variants use their own base.
+graded:
+  WS_beta:
+    base: WS
+    variants:
+      WS_b0.0: {generator: watts_strogatz, params: {k: 4, beta: 0.0}}
+      WS_b0.3: {generator: watts_strogatz, params: {k: 4, beta: 0.3}}
+      WS_b0.6: {generator: watts_strogatz, params: {k: 4, beta: 0.6}}
+      WS_b1.0: {generator: watts_strogatz, params: {k: 4, beta: 1.0}}
+  SBM_ratio:
+    base: SBM
+    variants:
+      SBM_r0.05: {generator: sbm, params: {blocks: 3, mean_degree: 4, ratio_out_in: 0.05}}
+      SBM_r0.3:  {generator: sbm, params: {blocks: 3, mean_degree: 4, ratio_out_in: 0.3}}
+      SBM_r0.6:  {generator: sbm, params: {blocks: 3, mean_degree: 4, ratio_out_in: 0.6}}
+      SBM_r1.0:  {generator: sbm, params: {blocks: 3, mean_degree: 4, ratio_out_in: 1.0}}
+  ER_degree:
+    base: ER
+    variants:
+      ER_d2: {generator: erdos_renyi, params: {mean_degree: 2}}
+      ER_d3: {generator: erdos_renyi, params: {mean_degree: 3}}
+      ER_d6: {generator: erdos_renyi, params: {mean_degree: 6}}
+      ER_d8: {generator: erdos_renyi, params: {mean_degree: 8}}
+  BA_m:
+    base: BA
+    variants:
+      BA_m1: {generator: barabasi_albert, params: {m: 1}}
+      BA_m3: {generator: barabasi_albert, params: {m: 3}}
+      BA_m4: {generator: barabasi_albert, params: {m: 4}}
+      BA_m5: {generator: barabasi_albert, params: {m: 5}}
+  ER_size:
+    base: ER_n20_30
+    variants:
+      ER_n30_40: {generator: erdos_renyi, params: {mean_degree: 4}, n_range: [30, 40]}
+      ER_n40_50: {generator: erdos_renyi, params: {mean_degree: 4}, n_range: [40, 50]}
+      ER_n50_60: {generator: erdos_renyi, params: {mean_degree: 4}, n_range: [50, 60]}
+      ER_n20_60: {generator: erdos_renyi, params: {mean_degree: 4}, n_range: [20, 60]}
+
+# extra Stage 1 base regime (size-base); it gets its own experts
+size_base:
+  ER_n20_30: {generator: erdos_renyi, params: {mean_degree: 4}, n_range: [20, 30]}
+
+# ---------------------------------------------------------------- P4 local edits (base family ER)
+# Failures are LOCAL: a random BFS ball covers ~1/3 of the nodes; FAIL deletes
+# fail_frac of the edges INCIDENT to the ball (at least one endpoint inside).
+# REPAIR keeps the intact graph and adds add_frac x (#incident edges) new random
+# edges between ball nodes.
+p4:
+  INTACT:  {generator: erdos_local_edit, params: {mean_degree: 4, mode: intact}}
+  LOCAL10: {generator: erdos_local_edit, params: {mean_degree: 4, mode: fail, fail_frac: 0.10, ball_frac: 0.33}}
+  LOCAL20: {generator: erdos_local_edit, params: {mean_degree: 4, mode: fail, fail_frac: 0.20, ball_frac: 0.33}}
+  LOCAL30: {generator: erdos_local_edit, params: {mean_degree: 4, mode: fail, fail_frac: 0.30, ball_frac: 0.33}}
+  REPAIR:  {generator: erdos_local_edit, params: {mean_degree: 4, mode: repair, add_frac: 0.10, ball_frac: 0.33}}
+
+# ---------------------------------------------------------------- tuning families (Phase 7 ONLY)
+tuning:
+  RGG: {generator: random_geometric, params: {mean_degree: 4}}
+  PLC: {generator: powerlaw_cluster, params: {m: 2, p_triangle: 0.5}}
+  RoC: {generator: ring_of_cliques_noisy, params: {clique_size: 4, rewire_frac: 0.10}}
+
+# ---------------------------------------------------------------- robustness (Phase 9 ONLY, never trained on)
+robustness:
+  RR4:      {generator: random_regular,  params: {d: 4}}
+  ER_n80:   {generator: erdos_renyi,     params: {mean_degree: 4}, n_range: [80, 80],   n_max: 160}
+  ER_n160:  {generator: erdos_renyi,     params: {mean_degree: 4}, n_range: [160, 160], n_max: 160}
+  BA_n80:   {generator: barabasi_albert, params: {m: 2},           n_range: [80, 80],   n_max: 160}
+  BA_n160:  {generator: barabasi_albert, params: {m: 2},           n_range: [160, 160], n_max: 160}
+  TZOO:     {generator: topology_zoo,    params: {license_checked: false}, n_max: 160}   # check license before use
+
+# ---------------------------------------------------------------- pool sizes (Phase 1)
+pools:
+  train_main: 20000        # per P1 family, per P4 regime, per tuning family
+  train_graded: 10000      # per graded variant and size base
+  train_drift_point: 2000  # per P3 parametric drift point (WS beta, 12 pools). Mixture drift
+                           # segments sample from the two anchor pools, so they need no new graphs.
+  eval: 100                # per regime, disjoint seed stream, exact OPT
+  supervised: 2000         # per P1 and P4 regime, for the non-RL GNN baseline

@@ -1,0 +1,43 @@
+{
+ "GNN trainable": {
+  "eta2_target": 0.6443217820499473,
+  "p_perm_target": 0.0017998200179982,
+  "eta2_source": 0.29881115410472264,
+  "p_perm_source": 0.21087891210878912,
+  "rho_AF_AB_vs_BA": -0.709090909090909,
+  "p_two_sided": 0.021665923367532435,
+  "mean_abs_asymmetry": 0.01003859043121338,
+  "mean_abs_AF": 0.005091540813446045
+ },
+ "GNN frozen": {
+  "eta2_target": 0.38687181063755016,
+  "p_perm_target": 0.09819018098190181,
+  "eta2_source": 0.6619960054984201,
+  "p_perm_source": 0.0013998600139986002,
+  "rho_AF_AB_vs_BA": -0.6606060606060605,
+  "p_two_sided": 0.03758837757140934,
+  "mean_abs_asymmetry": 0.004663753509521484,
+  "mean_abs_AF": 0.0024057507514953615
+ },
+ "MLP trainable": {
+  "eta2_target": 0.3582870369736747,
+  "p_perm_target": 0.12368763123687632,
+  "eta2_source": 0.4153626402506512,
+  "p_perm_source": 0.06319368063193681,
+  "rho_AF_AB_vs_BA": -0.5151515151515151,
+  "p_two_sided": 0.1275528697032343,
+  "mean_abs_asymmetry": 0.013671789169311523,
+  "mean_abs_AF": 0.007941522598266602
+ },
+ "MLP frozen": {
+  "eta2_target": 0.398721591024264,
+  "p_perm_target": 0.07779222077792221,
+  "eta2_source": 0.6060785837322633,
+  "p_perm_source": 0.007699230076992301,
+  "rho_AF_AB_vs_BA": -0.5151515151515151,
+  "p_two_sided": 0.1275528697032343,
+  "mean_abs_asymmetry": 0.009310069084167481,
+  "mean_abs_AF": 0.004773899316787719
+ },
+ "d_combined_max_relative_asymmetry": 0.059279952407387634
+}

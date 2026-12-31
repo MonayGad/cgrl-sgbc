@@ -1,0 +1,262 @@
+{
+ "code_commit": "75adeb5d3fdbbc5a0ba5622f68d0b4aed0f1746e",
+ "pools_manifest_sha256": "cc639c3af19d52051d3e2f792b1aaaad3f10fceaeddd7c6768f1d03e0aa73b16",
+ "gpu": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "G1": {
+  "tests": "pass",
+  "aggregate_tps": 17661.547012965053,
+  "throughput_pass": true
+ },
+ "throughput": {
+  "single_worker_tps": {
+   "M1": 9564.005337860957,
+   "M2": 10753.676168154703,
+   "M7": 8266.357439603795,
+   "M11": 8201.201813870282
+  },
+  "multi_worker": {
+   "M1 x4": {
+    "workers": 4,
+    "aggregate_tps": 17661.547012965053,
+    "per_worker_tps": [
+     4415.386753241263,
+     4432.4266544781785,
+     4880.046314969318,
+     4923.742220198165
+    ]
+   },
+   "M11 x4": {
+    "workers": 4,
+    "aggregate_tps": 15246.157218182185,
+    "per_worker_tps": [
+     3820.1309882012188,
+     3811.539304545546,
+     4119.826092829426,
+     4153.586438231768
+    ]
+   }
+  },
+  "overhead_vs_ft_gnn": {
+   "M1": 1.0,
+   "M2": 0.8893707777981295,
+   "M7": 1.1569794081296536,
+   "M11": 1.1661711972123199
+  }
+ },
+ "budget": {
+  "per_family": {
+   "RGG": {
+    "p": {
+     "250000": 0.9924229979515076,
+     "500000": 0.9908595085144043,
+     "1000000": 0.9843276739120483,
+     "2000000": 0.9930845499038696
+    },
+    "target_99pct_of_2M": 0.983153704404831,
+    "smallest_within_1pct": 250000
+   },
+   "PLC": {
+    "p": {
+     "250000": 0.9969965815544128,
+     "500000": 0.9969965815544128,
+     "1000000": 0.9969965815544128,
+     "2000000": 0.995702862739563
+    },
+    "target_99pct_of_2M": 0.9857458341121673,
+    "smallest_within_1pct": 250000
+   },
+   "RoC": {
+    "p": {
+     "250000": 0.9824999570846558,
+     "500000": 0.9831409454345703,
+     "1000000": 0.9293965697288513,
+     "2000000": 0.9276425242424011
+    },
+    "target_99pct_of_2M": 0.9183660989999771,
+    "smallest_within_1pct": 250000
+   }
+  },
+  "largest_needed": 250000,
+  "budget_per_regime": 500000,
+  "note": "rule 1 as written"
+ },
+ "budget_per_regime": 500000,
+ "c": 10.0,
+ "cscale": {
+  "regimes": [
+   "RGG",
+   "PLC"
+  ],
+  "seed": 100,
+  "updates_regime1": 61,
+  "probe_updates": 10,
+  "ppo_loss": [
+   0.014391594043700025,
+   0.011656223194440827,
+   0.01193946395360399,
+   0.012437027679989115,
+   0.012590476750046946,
+   0.01330593560007401,
+   0.012303182834293694,
+   0.012728826701641082,
+   0.013224010452395305,
+   0.01378457386395894
+  ],
+  "bc_loss": [
+   0.003583395853638649,
+   0.00263239536434412,
+   0.0031881274189800024,
+   0.004805477801710367,
+   0.0034791419748216867,
+   0.002918622922152281,
+   0.002797267399728298,
+   0.002718608593568206,
+   0.002528995042666793,
+   0.003812666516751051
+  ],
+  "pg": [
+   -0.0003157486498821527,
+   -1.6193807823583484e-05,
+   -0.00022905280638951808,
+   -0.0005764315137639642,
+   -0.00018402498972136527,
+   -0.0012548165395855904,
+   -0.0003058193251490593,
+   -0.00045102453441359103,
+   -0.0009067081264220178,
+   -0.00148296938277781
+  ],
+  "vf": [
+   0.0018345691496506333,
+   0.001991159049794078,
+   0.001562929479405284,
+   0.0007965131080709398,
+   0.0006049274234101176,
+   0.0005913725472055376,
+   0.0005981327267363667,
+   0.0005335284513421357,
+   0.0006022212910465896,
+   0.0007420282927341759
+  ],
+  "ent": [
+   1.4993129968643188,
+   1.2635608911514282,
+   1.2491875886917114,
+   1.225885272026062,
+   1.270891547203064,
+   1.2346805334091187,
+   1.2296429872512817,
+   1.254456639289856,
+   1.2618412971496582,
+   1.2672618627548218
+  ],
+  "ratio_ppo_over_bc": 4.146117335295133,
+  "c": 10.0,
+  "bc_states": 2000
+ },
+ "runtime": {
+  "factors": {
+   "ft": 1.0,
+   "other": 1.05,
+   "bc": 1.1569794081296536,
+   "sgbc": 1.1661711972123199,
+   "mix": 1.1034897040648268
+  },
+  "budget_scale": 1.0,
+  "hours": {
+   "Stage 1": 7.16,
+   "Tuning": 3.64,
+   "Stage 2 shard A": 8.25,
+   "Stage 2 shard B": 16.53,
+   "Stage 2 shard C": 12.37,
+   "Robustness (evaluation only, plan estimate)": 0.6
+  },
+  "total_gpu_hours": 48.55,
+  "formula": "Section 11: sum(raw x factor) / (aggregate throughput x 3600)"
+ },
+ "grid0_manifest": {
+  "what": "GRID (0% deletion) for feasibility-check run 3, pre-registration Amendment 2",
+  "regime": "GRID_d0.0",
+  "spec": {
+   "generator": "grid_deleted",
+   "params": {
+    "delete_frac": 0.0
+   }
+  },
+  "code_commit": "75adeb5d3fdbbc5a0ba5622f68d0b4aed0f1746e",
+  "scale": 1.0,
+  "seed_scheme": "as Phase 1: blake2b(f'{regime}|{split}|{index}|{salt}') & (2**63-1)",
+  "checks": {
+   "train_count": 20000,
+   "train_distinct": 9862,
+   "eval_count": 100,
+   "eval_distinct": 100,
+   "eval_in_train": 0,
+   "eval_redraws": 115,
+   "eval_all_valid": true,
+   "eval_all_proven_optimal": true,
+   "eval_mean_opt_over_greedy": 0.8976027397251065,
+   "train_mean_degree": 3.1716989302751823,
+   "n_min": 20,
+   "n_max": 60
+  },
+  "hard_failures": [],
+  "files": {
+   "train/GRID_d0.0.npz": "ae9e2dce9448ffdcddc25f37eda79672b9e506738145dcd3cb6772ed382cdf0f",
+   "eval/GRID_d0.0.npz": "2db652c95619820893b83ae380b037330655a5af6d2ba73e45248fbc30b1c4e2"
+  },
+  "build_seconds": 33.7
+ },
+ "c1_manifest": {
+  "what": "C1 evaluation pools, pre-registration Amendment 3",
+  "checks": {
+   "C1_ER_community": {
+    "graphs": 100,
+    "all_proven_optimal": true,
+    "all_valid": true,
+    "mean_opt_over_greedy": 0.9539895642455211,
+    "mean_opt_over_2approx": 0.7311590278781837
+   },
+   "C1_BA_heavy": {
+    "graphs": 100,
+    "all_proven_optimal": true,
+    "all_valid": true,
+    "mean_opt_over_greedy": 0.9337259883605921,
+    "mean_opt_over_2approx": 0.8055223443416446
+   },
+   "C1_WS_random": {
+    "graphs": 100,
+    "all_proven_optimal": true,
+    "all_valid": true,
+    "mean_opt_over_greedy": 0.9626386379025095,
+    "mean_opt_over_2approx": 0.7841431121922688
+   },
+   "C1_SBM_heavy": {
+    "graphs": 100,
+    "all_proven_optimal": true,
+    "all_valid": true,
+    "mean_opt_over_greedy": 0.9452841804526588,
+    "mean_opt_over_2approx": 0.8003488125639887
+   },
+   "C1_GRID_hub_expensive": {
+    "graphs": 100,
+    "all_proven_optimal": true,
+    "all_valid": true,
+    "mean_opt_over_greedy": 0.8993546692943312,
+    "mean_opt_over_2approx": 0.6257874293089778
+   }
+  },
+  "files": {
+   "eval/C1_ER_community.npz": "5974e547f622e6c1a0d751f9a5e8d7ad8696acf909e7ca1b59222cb112bfe752",
+   "eval/C1_BA_heavy.npz": "3f1b10c0d91056321cd34fd5245a97b6d652125a0ca0049c3631b5868fe73d52",
+   "eval/C1_WS_random.npz": "6f0f12c77f255a5c033c31d311b14b93c2e69246030700035cc1101a71db45d6",
+   "eval/C1_SBM_heavy.npz": "9f7d025e3020e48fc8234e8eb63b1ea9be77e4eb0e791da58f6cb47e294efce3",
+   "eval/C1_GRID_hub_expensive.npz": "2cc6c722071509802a2f41eb03acc821c108deb3cb332ba42ee2ac8218c126e2"
+  },
+  "hard_failures": [],
+  "seconds": 5.8
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "only costs differ": {
+  "pairs": 100,
+  "share_ge_0.03": 0.13,
+  "n_ge_0.03": 13,
+  "mean_loss": 0.011799097720875564,
+  "max_loss": 0.18549017981637436
+ },
+ "only topology differs": {
+  "pairs": 100,
+  "share_ge_0.03": 0.01,
+  "n_ge_0.03": 1,
+  "mean_loss": 0.0031898197294045246,
+  "max_loss": 0.03293783927910088
+ },
+ "both differ": {
+  "pairs": 400,
+  "share_ge_0.03": 0.14,
+  "n_ge_0.03": 56,
+  "mean_loss": 0.01293550377773927,
+  "max_loss": 0.1907875609705173
+ },
+ "C1 pairs": {
+  "pairs": 20,
+  "share_ge_0.03": 0.4,
+  "n_ge_0.03": 8,
+  "mean_loss": 0.032525823836973014,
+  "max_loss": 0.17540857098529514
+ },
+ "unit cost, topology differs": {
+  "pairs": 20,
+  "share_ge_0.03": 0.0,
+  "n_ge_0.03": 0,
+  "mean_loss": 0.0029488288868857846,
+  "max_loss": 0.012444011969155934
+ },
+ "C1 matrix": {
+  "ER|community->BA|heavy": 0.0111,
+  "ER|community->WS|random": 0.0,
+  "ER|community->SBM|heavy": 0.0111,
+  "ER|community->GRID|hub_expensive": 0.0196,
+  "BA|heavy->ER|community": 0.0461,
+  "BA|heavy->WS|random": 0.0461,
+  "BA|heavy->SBM|heavy": 0.0,
+  "BA|heavy->GRID|hub_expensive": 0.1477,
+  "WS|random->ER|community": 0.0,
+  "WS|random->BA|heavy": 0.0087,
+  "WS|random->SBM|heavy": 0.0087,
+  "WS|random->GRID|hub_expensive": 0.0167,
+  "SBM|heavy->ER|community": 0.0459,
+  "SBM|heavy->BA|heavy": 0.0,
+  "SBM|heavy->WS|random": 0.0459,
+  "SBM|heavy->GRID|hub_expensive": 0.1754,
+  "GRID|hub_expensive->ER|community": 0.0009,
+  "GRID|hub_expensive->BA|heavy": 0.0329,
+  "GRID|hub_expensive->WS|random": 0.0009,
+  "GRID|hub_expensive->SBM|heavy": 0.0329
+ }
+}

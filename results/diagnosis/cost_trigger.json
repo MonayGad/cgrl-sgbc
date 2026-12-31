@@ -1,0 +1,105 @@
+{
+ "criteria": "Amendment 4",
+ "within_checks": 3,
+ "updates_per_pattern": 30,
+ "sequence": [
+  "random",
+  "heavy",
+  "community",
+  "hub_expensive",
+  "hub_cheap"
+ ],
+ "M11_ER": {
+  "switches": [
+   245760,
+   491520,
+   737280,
+   983040
+  ],
+  "detections": [],
+  "hit": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "tau": 0.0022119309287518263
+ },
+ "A5_ER": {
+  "switches": [
+   245760,
+   491520,
+   737280,
+   983040
+  ],
+  "detections": [
+   270336,
+   516096,
+   761856,
+   966656,
+   1007616
+  ],
+  "hit": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "tau": 0.0022564346436411142
+ },
+ "M11_GRID": {
+  "switches": [
+   245760,
+   491520,
+   737280,
+   983040
+  ],
+  "detections": [],
+  "hit": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "tau": 0.00257388548925519
+ },
+ "A5_GRID": {
+  "switches": [
+   245760,
+   491520,
+   737280,
+   983040
+  ],
+  "detections": [
+   270336,
+   516096,
+   761856,
+   1007616
+  ],
+  "hit": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "tau": 0.0025221945252269506
+ },
+ "A5_stationary": {
+  "transitions": 2015232,
+  "detections": [],
+  "per_million": 0.0
+ },
+ "A5_topology": {
+  "switch": 245760,
+  "detections": [
+   270336
+  ],
+  "hit": true
+ },
+ "pass": {
+  "1_M11_blind": true,
+  "2_A5_detects_all": true,
+  "3_A5_false_alarms": true,
+  "4_A5_topology": true
+ }
+}

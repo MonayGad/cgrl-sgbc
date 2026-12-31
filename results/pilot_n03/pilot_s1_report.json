@@ -1,0 +1,109 @@
+{
+ "env": {
+  "commit": "393c973dd95a3e22c727ca3ecbeed2465cba3ee2",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "python": "3.13.16"
+ },
+ "queue": {
+  "jobs": 18,
+  "done": 18,
+  "remaining": 0,
+  "failed": [],
+  "session_seconds": 392.5,
+  "finished_this_session": 18,
+  "all_done": true
+ },
+ "seconds_per_job": {
+  "expert": {
+   "mean": 93.76930584907532,
+   "max": 105.16302680969238
+  },
+  "pair": {
+   "mean": 75.80785930156708,
+   "max": 106.35798192024231
+  }
+ },
+ "projected_N03_hours_training": 4.93,
+ "slots": 4,
+ "experts": [
+  {
+   "job": "stage1_expert__gin_dense__-__None__s900__ER",
+   "p": 0.9821944236755371,
+   "p_greedy": 0.9531089067459106,
+   "p >= greedy - 0.05 (information only, not G2)": true,
+   "reservoir": 10000,
+   "last_window": 50176,
+   "returns_logged": 61,
+   "U": 61
+  },
+  {
+   "job": "stage1_expert__mlp_node__-__None__s900__ER",
+   "p": 0.9668686985969543,
+   "p_greedy": 0.9531089067459106,
+   "p >= greedy - 0.05 (information only, not G2)": true,
+   "reservoir": 10000,
+   "last_window": 50176,
+   "returns_logged": 61,
+   "U": 61
+  },
+  {
+   "job": "stage1_expert__gin_dense__-__None__s900__WS",
+   "p": 0.9759430289268494,
+   "p_greedy": 0.9535267353057861,
+   "p >= greedy - 0.05 (information only, not G2)": true,
+   "reservoir": 10000,
+   "last_window": 50176,
+   "returns_logged": 61,
+   "U": 61
+  },
+  {
+   "job": "stage1_expert__mlp_node__-__None__s900__WS",
+   "p": 0.9726396799087524,
+   "p_greedy": 0.9535267353057861,
+   "p >= greedy - 0.05 (information only, not G2)": true,
+   "reservoir": 10000,
+   "last_window": 50176,
+   "returns_logged": 61,
+   "U": 61
+  },
+  {
+   "job": "stage1_p4ref__gin_dense__-__None__s900__INTACT",
+   "p": 0.9814325571060181,
+   "p_greedy": 0.9628872275352478,
+   "p >= greedy - 0.05 (information only, not G2)": true,
+   "reservoir": 10000,
+   "last_window": 50176,
+   "returns_logged": 61,
+   "U": 61
+  }
+ ],
+ "artifacts_complete": {
+  "stage1_expert__gin_dense__-__None__s900__ER": true,
+  "stage1_expert__mlp_node__-__None__s900__ER": true,
+  "stage1_expert__gin_dense__-__None__s900__WS": true,
+  "stage1_expert__mlp_node__-__None__s900__WS": true,
+  "stage1_p4ref__gin_dense__-__None__s900__INTACT": true
+ },
+ "pairs_start_from_their_expert": true,
+ "repeat_run_abs_diff": {
+  "p_A_after": 0.0,
+  "p_B_final": 0.0,
+  "forgetting": 0.0,
+  "p_B_zero_shot": 0.0,
+  "curve_max_abs_diff": 0.0
+ },
+ "resume_check_ok": true,
+ "torch_versions": [
+  "2.11.0+cu130"
+ ],
+ "commits": [
+  "393c973dd95a3e22c727ca3ecbeed2465cba3ee2"
+ ],
+ "non_finite": [],
+ "note": "Feasibility only (Amendment 5). Not a result; does not decide G2."
+}

@@ -1,0 +1,67 @@
+# 14 Stage 2 methods, 4 SGBC ablations, references.
+# Equal tuning budget: exactly ONE tuned parameter per method, 3 values, 2 tuning seeds.
+# `boundaries`: none | oracle | first_only (oracle boundary used only once).
+# `reuse_regime1`: may start regime 1 from the saved Stage 1 checkpoint (see plan 8.3).
+
+methods:
+  M1:  {name: FT-GNN,        encoder: gin_dense, boundaries: none,       reuse_regime1: true,  bc: false,
+        tune: {param: ppo.lr,         grid: [1.0e-4, 3.0e-4, 1.0e-3]}}
+  M2:  {name: FT-MLP,        encoder: mlp_node,  boundaries: none,       reuse_regime1: true,  bc: false,
+        tune: {param: ppo.lr,         grid: [1.0e-4, 3.0e-4, 1.0e-3]}}
+  M3:  {name: EWC-online,    encoder: gin_dense, boundaries: oracle,     reuse_regime1: true,  bc: false,
+        fisher_states: 1024,
+        tune: {param: ewc.lambda,     grid: [100.0, 1000.0, 10000.0]}}
+  M4:  {name: ShrinkPerturb, encoder: gin_dense, boundaries: oracle,     reuse_regime1: true,  bc: false,
+        noise_scale: 0.01,
+        tune: {param: snp.alpha,      grid: [0.9, 0.7, 0.5]}}
+  M5:  {name: UPGD,          encoder: gin_dense, boundaries: none,       reuse_regime1: false, bc: false,
+        tune: {param: upgd.sigma,     grid: [1.0e-3, 1.0e-2, 1.0e-1]}}
+  M6:  {name: FROG,          encoder: gin_dense, boundaries: first_only, reuse_regime1: true,  bc: false,
+        tune: {param: frog.head_lr,   grid: [1.0e-4, 3.0e-4, 1.0e-3]}}
+  M7:  {name: BC-Oracle,     encoder: gin_dense, boundaries: oracle,     reuse_regime1: true,  bc: true,
+        buffer_select: reservoir, kl: forward, weighting: uniform,
+        tune: {param: bc.lambda0,     grid: [0.1, 1.0, 10.0]}}
+  M8:  {name: ER-Coverage,   encoder: gin_dense, boundaries: oracle,     reuse_regime1: true,  bc: true,
+        buffer_select: kcenter_embedding, kl: forward, weighting: uniform,
+        tune: {param: bc.lambda0,     grid: [0.1, 1.0, 10.0]}}
+  M9:  {name: BC-Reward,     encoder: gin_dense, boundaries: detected_reward, reuse_regime1: true, bc: true,
+        buffer_select: reservoir, kl: forward, weighting: uniform, lambda0_from: M7,
+        tune: {param: detector.threshold_sigma, grid: [2.0, 3.0, 4.0]}}
+  M10: {name: PeriodicRetrain, encoder: gin_dense, boundaries: oracle,   reuse_regime1: true,  bc: false,
+        note: "re-initialize at each boundary; train on a uniform mix of all regimes seen so far",
+        tune: {param: ppo.lr,         grid: [1.0e-4, 3.0e-4, 1.0e-3]}}
+  M11: {name: SGBC-GNN,      encoder: gin_dense, boundaries: detected_structural, reuse_regime1: true, bc: true,
+        buffer_select: reservoir, kl: forward, weighting: distance_g,
+        tune: {param: bc.lambda0,     grid: [0.1, 1.0, 10.0]}}
+  M12: {name: SGBC-MLP,      encoder: mlp_node,  boundaries: detected_structural, reuse_regime1: true, bc: true,
+        buffer_select: reservoir, kl: forward, weighting: distance_g,
+        tune: {param: bc.lambda0,     grid: [0.1, 1.0, 10.0]}}
+  M13: {name: LLR-BC-style,  encoder: gin_dense, boundaries: oracle,     reuse_regime1: true,  bc: true,
+        buffer_select: end_of_regime, kl: reverse, weighting: confidence,
+        note: "adapted from Pei et al. ICLR 2026; implement CaEW + DsBC from the paper and github.com/PeiJY/LLR-BC (check license)",
+        tune: {param: bc.lambda0,     grid: [0.1, 1.0, 10.0]}}
+  M14: {name: FROG+BC,       encoder: gin_dense, boundaries: oracle,     reuse_regime1: true,  bc: true,
+        buffer_select: reservoir, kl: forward, weighting: uniform, head_lr_from: M6,
+        note: "our combination of M6 and M7, not a published method",
+        tune: {param: bc.lambda0,     grid: [0.1, 1.0, 10.0]}}
+
+ablations:   # inherit M11's tuned lambda0; run on P1 and P3 only
+  A1: {name: SGBC-trigger-only,  base: M11, weighting: uniform}
+  A2: {name: SGBC-weights-only,  base: M11, boundaries: oracle}
+  A3: {name: SGBC-desc-degclust, base: M11, descriptor: degree_clustering}
+  A4: {name: SGBC-desc-spectral, base: M11, descriptor: spectral}
+  # Amendment 4: cost-aware descriptor (topology + 3 cost statistics), C1 track only
+  A5: {name: SGBC-cost-desc,     base: M11, cost_descriptor: true, protocols: [C1]}
+  protocols: [P1, P3]
+
+references:
+  joint:      {name: Joint-multitask, encoder: gin_dense, protocols: [P1, P2, P3, P4], budget: per_protocol_total}
+  heuristics: [greedy_max_degree, two_approx_matching]
+  supervised: {name: Sup-GNN, variants: [sequential, joint]}
+
+stage1:
+  conditions:
+    - {encoder: gin_dense, frozen_after_A: false}
+    - {encoder: gin_dense, frozen_after_A: true}
+    - {encoder: mlp_node,  frozen_after_A: false}
+    - {encoder: mlp_node,  frozen_after_A: true}

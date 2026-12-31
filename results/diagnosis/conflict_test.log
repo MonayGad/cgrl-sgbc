@@ -1,0 +1,67 @@
+[    10s] graphs and exact optima: ER
+[    10s] graphs and exact optima: BA
+[    11s] graphs and exact optima: WS
+[    12s] graphs and exact optima: SBM
+[    17s] graphs and exact optima: GRID
+[    18s] graphs and exact optima: WS_b0.0
+[    47s] graphs and exact optima: GRID_d0.0
+[    49s] graphs and exact optima: ER|hub_cheap
+[    55s] graphs and exact optima: ER|hub_expensive
+[    57s] graphs and exact optima: ER|community
+[    60s] graphs and exact optima: ER|random
+[    61s] graphs and exact optima: ER|heavy
+[    62s] graphs and exact optima: BA|hub_cheap
+[    64s] graphs and exact optima: BA|hub_expensive
+[    64s] graphs and exact optima: BA|community
+[    65s] graphs and exact optima: BA|random
+[    66s] graphs and exact optima: BA|heavy
+[    67s] graphs and exact optima: WS|hub_cheap
+[    68s] graphs and exact optima: WS|hub_expensive
+[    69s] graphs and exact optima: WS|community
+[    70s] graphs and exact optima: WS|random
+[    71s] graphs and exact optima: WS|heavy
+[    72s] graphs and exact optima: SBM|hub_cheap
+[    74s] graphs and exact optima: SBM|hub_expensive
+[    75s] graphs and exact optima: SBM|community
+[    76s] graphs and exact optima: SBM|random
+[    77s] graphs and exact optima: SBM|heavy
+[    87s] graphs and exact optima: GRID|hub_cheap
+[    94s] graphs and exact optima: GRID|hub_expensive
+[    96s] graphs and exact optima: GRID|community
+[   103s] graphs and exact optima: GRID|random
+[   104s] graphs and exact optima: GRID|heavy
+[   143s] best rule ER: {'a': 2.0, 'b': 3.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9961
+[   178s] best rule BA: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 1.0000
+[   213s] best rule WS: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 1.0}  train p 0.9823
+[   246s] best rule SBM: {'a': 2.0, 'b': 3.0, 'e': 0.0, 'c': -2.0, 'd': 1.0}  train p 0.9966
+[   277s] best rule GRID: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9787
+[   311s] best rule WS_b0.0: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9687
+[   344s] best rule GRID_d0.0: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9507
+[   378s] best rule ER|hub_cheap: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': -1.0}  train p 0.9876
+[   413s] best rule ER|hub_expensive: {'a': 2.0, 'b': 0.0, 'e': 0.0, 'c': -1.0, 'd': 1.0}  train p 0.9579
+[   448s] best rule ER|community: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9760
+[   511s] best rule ER|random: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 0.0}  train p 0.9788
+[   586s] best rule ER|heavy: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9614
+[   658s] best rule BA|hub_cheap: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 0.0}  train p 0.9974
+[   735s] best rule BA|hub_expensive: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 0.0}  train p 0.9743
+[   806s] best rule BA|community: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9880
+[   877s] best rule BA|random: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9904
+[   953s] best rule BA|heavy: {'a': 1.0, 'b': 0.0, 'e': 0.0, 'c': -0.5, 'd': 0.0}  train p 0.9630
+[  1029s] best rule WS|hub_cheap: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9770
+[  1104s] best rule WS|hub_expensive: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 1.0}  train p 0.9712
+[  1178s] best rule WS|community: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 1.0}  train p 0.9732
+[ 20309s] best rule WS|random: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9749
+[ 20351s] best rule WS|heavy: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 0.0}  train p 0.9655
+[ 20393s] best rule SBM|hub_cheap: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9881
+[ 20436s] best rule SBM|hub_expensive: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9667
+[ 20473s] best rule SBM|community: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': 0.0}  train p 0.9733
+[ 20514s] best rule SBM|random: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': 0.0}  train p 0.9788
+[ 20561s] best rule SBM|heavy: {'a': 1.0, 'b': 0.0, 'e': 0.0, 'c': -0.5, 'd': 0.0}  train p 0.9603
+[ 20600s] best rule GRID|hub_cheap: {'a': 1.0, 'b': 1.0, 'e': 0.0, 'c': -1.0, 'd': -1.0}  train p 0.9706
+[ 20637s] best rule GRID|hub_expensive: {'a': 2.0, 'b': 3.0, 'e': 0.0, 'c': -0.5, 'd': -1.0}  train p 0.9589
+[ 20682s] best rule GRID|community: {'a': 1.0, 'b': 3.0, 'e': 3.0, 'c': -0.5, 'd': -1.0}  train p 0.9701
+[ 20723s] best rule GRID|random: {'a': 2.0, 'b': 3.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9640
+[ 20767s] best rule GRID|heavy: {'a': 2.0, 'b': 1.0, 'e': 0.0, 'c': -2.0, 'd': -1.0}  train p 0.9408
+[ 20830s] unit (current) max loss 0.0124 -> confirms diagnosis: False
+[ 20830s] weighted: clear-loss share 0.117 of 600 pairs -> weak conflict: report and decide with the supervisor
+[ 20830s] {"same topology, different pattern": [0.13, 100], "same pattern, different topology": [0.01, 100], "both different": [0.14, 400], "pairs involving 'heavy' (control)": [0.2909090909090909, 220], "pairs without 'heavy'": [0.015789473684210527, 380]}

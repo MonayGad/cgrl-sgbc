@@ -1,0 +1,11 @@
+# Written by the Phase 6 analysis script. Do not edit by hand.
+g: one
+decided_by: cgrl/stage1/analysis.py (Phase 6)
+rule: 'PREREGISTRATION.md Section 4, rule 2: if the 95% CI of rho(AF, d_combined)
+  for trainable GNN lies entirely above 0, g(d) = clip(d / median(d), 0.25, 4) (''distance'');
+  otherwise g = 1 (''one'')'
+rho_AF_d_combined_gnn_trainable: 0.165103
+ci95:
+- -0.181181
+- 0.47417
+code_commit: 65c1055a6f7bc3080f0fec89254c57623dd96b40

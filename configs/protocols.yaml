@@ -1,0 +1,59 @@
+# Task sequences. One segment = one regime trained for `budget_per_regime`
+# environment transitions (ppo.yaml). Orders are fixed here (not drawn at run time),
+# so every method sees exactly the same sequences.
+
+P1:   # discrete family switches
+  type: abrupt
+  orders:
+    - [ER, BA, WS, SBM, GRID]
+    - [GRID, SBM, BA, ER, WS]
+    - [WS, ER, GRID, BA, SBM]
+
+P2:   # recurring regimes: pattern A -> B -> A -> C -> B over a family triple
+  type: abrupt
+  pattern: [A, B, A, C, B]
+  orders:
+    - {A: ER,  B: BA,   C: SBM}
+    - {A: WS,  B: GRID, C: ER}
+    - {A: BA,  B: SBM,  C: WS}
+
+P3:   # gradual drift, no boundaries
+  type: drift
+  # 5 anchors -> 4 drift segments of equal length (total = 5 x budget_per_regime).
+  # Inside a segment the drift parameter alpha goes 0 -> 1 in `points_per_segment`
+  # equal steps; a graph is drawn from the next anchor with probability alpha,
+  # otherwise from the current one ("mixture"). The WS->ER and ER->WS segments
+  # instead interpolate WS beta directly between 0.1 and 1.0 ("parametric").
+  points_per_segment: 12          # -> 1 + 4*12 = 49 distinct drift distributions
+  orders:
+    - [ER, BA, WS, SBM, GRID]
+    - [GRID, SBM, BA, ER, WS]
+    - [WS, ER, GRID, BA, SBM]
+  parametric_segments:
+    - {from: WS, to: ER, param: beta, start: 0.1, end: 1.0}
+    - {from: ER, to: WS, param: beta, start: 1.0, end: 0.1}
+  # boundaries given ONLY to methods that need them: the anchor times
+  # (every total/4 transitions). This is a best case for those methods.
+  oracle_boundaries: anchors
+
+P4:   # local edits on ER
+  type: abrupt
+  orders:
+    - [INTACT, LOCAL10, LOCAL20, LOCAL30, REPAIR]
+    - [LOCAL20, INTACT, REPAIR, LOCAL10, LOCAL30]
+    - [LOCAL30, REPAIR, LOCAL10, INTACT, LOCAL20]
+
+TUNING:   # held-out families, used only in Phase 7
+  type: abrupt
+  orders:
+    - [RGG, PLC, RoC, RGG, PLC]
+
+seeds: [0, 1, 2, 3, 4]
+tuning_seeds: [100, 101]
+
+C1:   # positive-control track (pre-registration Amendment 3): minimum-weight vertex cover.
+      # P1's orders, with each topology replaced by its C1 regime (topology + cost pattern;
+      # costs defined in cgrl/env/costs.py, chosen from the conflict test by the stated rule).
+  type: abrupt
+  base: P1
+  map: {ER: C1_ER_community, BA: C1_BA_heavy, WS: C1_WS_random, SBM: C1_SBM_heavy, GRID: C1_GRID_hub_expensive}

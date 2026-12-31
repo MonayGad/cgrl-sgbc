@@ -1,0 +1,250 @@
+{
+ "M3": [
+  {
+   "closed": 0,
+   "bytes": 28672,
+   "parts": {
+    "res": 28672
+   }
+  },
+  {
+   "closed": 1,
+   "bytes": 301096,
+   "parts": {
+    "F": 136212,
+    "anchor": 136212,
+    "res": 28672
+   }
+  },
+  {
+   "closed": 2,
+   "bytes": 301096,
+   "parts": {
+    "F": 136212,
+    "anchor": 136212,
+    "res": 28672
+   }
+  },
+  {
+   "closed": 3,
+   "bytes": 301096,
+   "parts": {
+    "F": 136212,
+    "anchor": 136212,
+    "res": 28672
+   }
+  },
+  {
+   "closed": 4,
+   "bytes": 301096,
+   "parts": {
+    "F": 136212,
+    "anchor": 136212,
+    "res": 28672
+   }
+  }
+ ],
+ "M7": [
+  {
+   "closed": 0,
+   "bytes": 280000,
+   "parts": {
+    "res": 280000
+   }
+  },
+  {
+   "closed": 1,
+   "bytes": 832000,
+   "parts": {
+    "res": 560000,
+    "bank": 272000
+   }
+  },
+  {
+   "closed": 2,
+   "bytes": 1384000,
+   "parts": {
+    "res": 840000,
+    "bank": 544000
+   }
+  },
+  {
+   "closed": 3,
+   "bytes": 1936000,
+   "parts": {
+    "res": 1120000,
+    "bank": 816000
+   }
+  },
+  {
+   "closed": 4,
+   "bytes": 2488000,
+   "parts": {
+    "res": 1400000,
+    "bank": 1088000
+   }
+  }
+ ],
+ "M9": [
+  {
+   "closed": 0,
+   "bytes": 280008,
+   "parts": {
+    "res": 280000,
+    "acc": 8
+   }
+  },
+  {
+   "closed": 1,
+   "bytes": 832008,
+   "parts": {
+    "res": 560000,
+    "bank": 272000,
+    "acc": 8
+   }
+  },
+  {
+   "closed": 2,
+   "bytes": 1384008,
+   "parts": {
+    "res": 840000,
+    "bank": 544000,
+    "acc": 8
+   }
+  },
+  {
+   "closed": 3,
+   "bytes": 1936008,
+   "parts": {
+    "res": 1120000,
+    "bank": 816000,
+    "acc": 8
+   }
+  },
+  {
+   "closed": 4,
+   "bytes": 2488008,
+   "parts": {
+    "res": 1400000,
+    "bank": 1088000,
+    "acc": 8
+   }
+  }
+ ],
+ "M11": [
+  {
+   "closed": 0,
+   "bytes": 1536008,
+   "parts": {
+    "res": 280000,
+    "win": 225720,
+    "win_t": 4104,
+    "count": 8,
+    "cal_gid": 800016,
+    "protos": 225280,
+    "mu": 440,
+    "sd": 440
+   }
+  },
+  {
+   "closed": 1,
+   "bytes": 2313288,
+   "parts": {
+    "res": 560000,
+    "bank": 272000,
+    "win": 225720,
+    "win_t": 4104,
+    "count": 8,
+    "cal_gid": 800016,
+    "protos": 450560,
+    "mu": 440,
+    "sd": 440
+   }
+  },
+  {
+   "closed": 2,
+   "bytes": 3090568,
+   "parts": {
+    "res": 840000,
+    "bank": 544000,
+    "win": 225720,
+    "win_t": 4104,
+    "count": 8,
+    "cal_gid": 800016,
+    "protos": 675840,
+    "mu": 440,
+    "sd": 440
+   }
+  },
+  {
+   "closed": 3,
+   "bytes": 3867848,
+   "parts": {
+    "res": 1120000,
+    "bank": 816000,
+    "win": 225720,
+    "win_t": 4104,
+    "count": 8,
+    "cal_gid": 800016,
+    "protos": 901120,
+    "mu": 440,
+    "sd": 440
+   }
+  },
+  {
+   "closed": 4,
+   "bytes": 4645128,
+   "parts": {
+    "res": 1400000,
+    "bank": 1088000,
+    "win": 225720,
+    "win_t": 4104,
+    "count": 8,
+    "cal_gid": 800016,
+    "protos": 1126400,
+    "mu": 440,
+    "sd": 440
+   }
+  }
+ ],
+ "M13": [
+  {
+   "closed": 0,
+   "bytes": 1480000,
+   "parts": {
+    "res": 1480000
+   }
+  },
+  {
+   "closed": 1,
+   "bytes": 1480000,
+   "parts": {
+    "res": 1480000
+   }
+  },
+  {
+   "closed": 2,
+   "bytes": 1480000,
+   "parts": {
+    "res": 1480000
+   }
+  },
+  {
+   "closed": 3,
+   "bytes": 1480000,
+   "parts": {
+    "res": 1480000
+   }
+  },
+  {
+   "closed": 4,
+   "bytes": 1480000,
+   "parts": {
+    "res": 1480000
+   }
+  }
+ ],
+ "network_bytes": 136212,
+ "M10_pool_bytes_per_regime": 9040000,
+ "graph_bytes": 450
+}

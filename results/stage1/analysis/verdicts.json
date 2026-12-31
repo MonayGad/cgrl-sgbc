@@ -1,0 +1,49 @@
+{
+ "verdicts": {
+  "H1": {
+   "confirmed": false,
+   "rho": 0.16510318949343342,
+   "ci": [
+    -0.1811813956062199,
+    0.47417029645140996
+   ],
+   "p_holm": 0.5641658519022833,
+   "mixed_slope_gnn_trainable": {
+    "slope_per_sd_d": 0.0021575006358141883,
+    "se": 0.0008573018501751644,
+    "ci": [
+     0.0004771890094708662,
+     0.0038378122621575105
+    ],
+    "p_one_sided_gt0": 0.005924373207817062,
+    "slope_in_sd_of_outcome": 0.18441414217485338
+   }
+  },
+  "H2": {
+   "confirmed": true,
+   "gnn_coef": {
+    "estimate": -0.003025303483009338,
+    "se": 0.0011419532985097642,
+    "ci": [
+     -0.005263531948088476,
+     -0.0007870750179301998
+    ],
+    "p_one_sided_lt0": 0.004033701910689993
+   },
+   "p_holm": 0.019976749012361496
+  },
+  "rule": "results/stage1/ANALYSIS_SPEC.md, Section 4"
+ },
+ "g_decision": {
+  "g": "one",
+  "rule": "PREREGISTRATION.md Section 4, rule 2: if the 95% CI of rho(AF, d_combined) for trainable GNN lies entirely above 0, g(d) = clip(d / median(d), 0.25, 4) ('distance'); otherwise g = 1 ('one')",
+  "rho": 0.16510318949343342,
+  "ci": [
+   -0.1811813956062199,
+   0.47417029645140996
+  ],
+  "ci_entirely_above_0": false
+ },
+ "G2_pass": true,
+ "code_commit": "65c1055a6f7bc3080f0fec89254c57623dd96b40"
+}

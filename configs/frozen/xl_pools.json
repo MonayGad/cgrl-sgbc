@@ -1,0 +1,78 @@
+{
+ "what": "larger graphs with C1 costs, Amendment 20",
+ "n_range": [
+  80,
+  120
+ ],
+ "n_max": 120,
+ "checks": {
+  "ER": {
+   "train": 10000,
+   "eval": 100,
+   "n_min": 80,
+   "n_max": 120,
+   "mean_degree": 3.998,
+   "proven_optimal": 100,
+   "valid_covers": 100,
+   "eval_graphs_in_train": 0,
+   "greedy_p": 0.9548
+  },
+  "BA": {
+   "train": 10000,
+   "eval": 100,
+   "n_min": 80,
+   "n_max": 120,
+   "mean_degree": 3.92,
+   "proven_optimal": 100,
+   "valid_covers": 100,
+   "eval_graphs_in_train": 0,
+   "greedy_p": 0.9269
+  },
+  "WS": {
+   "train": 10000,
+   "eval": 100,
+   "n_min": 80,
+   "n_max": 120,
+   "mean_degree": 4.0,
+   "proven_optimal": 100,
+   "valid_covers": 100,
+   "eval_graphs_in_train": 0,
+   "greedy_p": 0.9601
+  },
+  "SBM": {
+   "train": 10000,
+   "eval": 100,
+   "n_min": 80,
+   "n_max": 120,
+   "mean_degree": 3.993,
+   "proven_optimal": 100,
+   "valid_covers": 100,
+   "eval_graphs_in_train": 0,
+   "greedy_p": 0.9293
+  },
+  "GRID": {
+   "train": 10000,
+   "eval": 100,
+   "n_min": 80,
+   "n_max": 120,
+   "mean_degree": 3.131,
+   "proven_optimal": 100,
+   "valid_covers": 100,
+   "eval_graphs_in_train": 0,
+   "greedy_p": 0.8851
+  }
+ },
+ "hard_failures": [],
+ "digests": {
+  "eval/C1_BA_heavy": "9ec39e931f51de89d952c8b1798bed47a3ba36c49f1368dc87cc8b4c4390e978",
+  "eval/C1_ER_community": "3dfeb3c2911c4e040c6e5f3153dca91550134d090a2502b7b17a425144ebade8",
+  "eval/C1_GRID_hub_expensive": "fbd61fd65c9bfda04c2b1f66aa7470eb4f9698eac61483ba483eef24a3e12cfc",
+  "eval/C1_SBM_heavy": "31fc2015f77ec7db9220680f5411466cc06a82aa74f8f8e3f349f3d7348760cc",
+  "eval/C1_WS_random": "a574ca53ed97b3f8e2a197b0e7e3555a547cfcad749e15f6eef8c0c372c7ece1",
+  "train/BA": "a45b408f36b5d7ee5cd3418655a811570f86bc8f957047260ea7792e2f90cc16",
+  "train/ER": "e9ffb7d25cc9da2d96fa9ace8541b128619dd2d08472eaadfc0b47a9804bc0f9",
+  "train/GRID": "d47c4fd8d3d7e7efc9c9b0ab1a387dcb3ee1fd49cf9a91f6db303252f1fbebc6",
+  "train/SBM": "b5d8192dd585f1f56ed7269ed753776263603695392a23f0a26f8f8ae5496b2d",
+  "train/WS": "5544dd75963ce614fd956341371110306849f2294fac1d08a200c0df72bd4f00"
+ }
+}

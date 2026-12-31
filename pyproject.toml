@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cgrl"
+version = "0.1.0"
+description = "Continual Graph RL for Evolving Networks + Shift-Gated Behaviour Consolidation (SGBC)"
+requires-python = ">=3.10"
+# Lower bounds only: torch is NOT installed by pip here; we use the version
+# preinstalled on Kaggle and record it in every run (see README, "Versions").
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "networkx>=3.1",
+    "pyyaml>=6.0",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "ortools>=9.8",
+    "statsmodels>=0.14",
+    "rliable>=1.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4", "torch_geometric>=2.4"]
+
+[tool.setuptools.packages.find]
+include = ["cgrl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:warnings -rfE"   # end the output with one line per failure (the notebook prints the tail)

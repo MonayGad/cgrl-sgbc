@@ -1,0 +1,63 @@
+{
+ "criteria": "Amendment 20, item 3",
+ "best_rule_a_b_c": {
+  "ER": [
+   -0.5,
+   0.5,
+   10
+  ],
+  "BA": [
+   0,
+   -0.5,
+   10
+  ],
+  "WS": [
+   -0.5,
+   0,
+   1
+  ],
+  "SBM": [
+   -0.5,
+   0.5,
+   10
+  ],
+  "GRID": [
+   -1,
+   0,
+   10
+  ]
+ },
+ "p_own_rule": {
+  "ER": 0.9407,
+  "BA": 0.9771,
+  "WS": 0.8784,
+  "SBM": 0.9432,
+  "GRID": 0.9106
+ },
+ "loss": {
+  "BA rule on ER": 0.0017,
+  "WS rule on ER": 0.0842,
+  "SBM rule on ER": 0.0,
+  "GRID rule on ER": 0.0308,
+  "ER rule on BA": 0.0125,
+  "WS rule on BA": 0.1864,
+  "SBM rule on BA": 0.0125,
+  "GRID rule on BA": 0.0868,
+  "ER rule on WS": 0.0041,
+  "BA rule on WS": 0.0005,
+  "SBM rule on WS": 0.0041,
+  "GRID rule on WS": 0.0035,
+  "ER rule on SBM": 0.0,
+  "BA rule on SBM": 0.0062,
+  "WS rule on SBM": 0.0665,
+  "GRID rule on SBM": 0.0273,
+  "ER rule on GRID": 0.008,
+  "BA rule on GRID": 0.01,
+  "WS rule on GRID": 0.0084,
+  "SBM rule on GRID": 0.008
+ },
+ "pairs_ge_0.03": 5,
+ "pairs": 20,
+ "mean_loss": 0.028075,
+ "max_loss": 0.1864
+}

@@ -1,0 +1,47 @@
+{
+ "what": "minimum dominating sets of the frozen evaluation graphs, Amendment 20",
+ "checks": {
+  "ER": {
+   "graphs": 100,
+   "proven_optimal": 100,
+   "valid": 100,
+   "mean_opt": 9.99,
+   "greedy_p": 0.9205
+  },
+  "BA": {
+   "graphs": 100,
+   "proven_optimal": 100,
+   "valid": 100,
+   "mean_opt": 8.14,
+   "greedy_p": 0.9652
+  },
+  "WS": {
+   "graphs": 100,
+   "proven_optimal": 100,
+   "valid": 100,
+   "mean_opt": 8.48,
+   "greedy_p": 0.8733
+  },
+  "SBM": {
+   "graphs": 100,
+   "proven_optimal": 100,
+   "valid": 100,
+   "mean_opt": 9.77,
+   "greedy_p": 0.9151
+  },
+  "GRID": {
+   "graphs": 100,
+   "proven_optimal": 100,
+   "valid": 100,
+   "mean_opt": 11.49,
+   "greedy_p": 0.8657
+  }
+ },
+ "digests": {
+  "eval/BA": "976d4ee0fbd1533558941b8ee1accd14e4eed7536637b6108ef2e3d3589b1c1a",
+  "eval/ER": "39cbe01cfd647581b1eadd94b3491e67eb6c7f833a7ee6e516785f1967fd6835",
+  "eval/GRID": "81162d830868ef66983a0646c870c7fdbdf9f2d6a29db1ed6070b512915d0433",
+  "eval/SBM": "e458237b07b4220888327bd2e694bab3f0b586e6354b7a920e483f908cca4697",
+  "eval/WS": "e1a7f73a98f6e925bb7721fa792366ecac39ffb894b261bf03bd5e2f1c48c668"
+ }
+}

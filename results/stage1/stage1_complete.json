@@ -1,0 +1,14 @@
+{
+ "env": {
+  "commit": "393c973dd95a3e22c727ca3ecbeed2465cba3ee2",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "python": "3.13.16"
+ },
+ "jobs": 910,
+ "non_finite": []
+}

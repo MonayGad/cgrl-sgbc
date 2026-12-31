@@ -1,0 +1,34 @@
+{
+ "env": {
+  "commit": "0b51e5a6b79f88aedf6be6380d56cbedbaa7229c",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "python": "3.13.16"
+ },
+ "summary": {
+  "complete": true,
+  "part": "B",
+  "stage": "all",
+  "jobs": 176,
+  "remaining": 0,
+  "failed": [],
+  "lam15": null
+ },
+ "repeats": {
+  "M11|C1|o0|s0": {
+   "phase8": {
+    "AP": 0.9775510430335999,
+    "AF": -2.396106719970703e-05
+   },
+   "now": {
+    "AP": 0.9775510430335999,
+    "AF": -2.396106719970703e-05
+   },
+   "identical": true
+  }
+ }
+}

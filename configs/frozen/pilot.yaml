@@ -1,0 +1,5 @@
+# Pilot decisions (Phase 4), copied from the N02 report. Do not edit by hand.
+budget_per_regime: 500000
+loss_scale_c: 10.0
+source: results/pilot_n02/pilot_report.json (N02, decision rules 1 and 5)
+pilot_code_commit: 75adeb5d3fdbbc5a0ba5622f68d0b4aed0f1746e

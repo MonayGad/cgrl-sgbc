@@ -1,0 +1,36 @@
+{
+  "kaggle_dataset": "cgrl-pools (version 1, output of notebook N01 run with code ee25313)",
+  "manifest_sha256": "cc639c3af19d52051d3e2f792b1aaaad3f10fceaeddd7c6768f1d03e0aa73b16",
+  "code_commit": "ee253135ead46fd4b63c5be89db4c74cb1749f67",
+  "config_hash": "524ee1a272624463",
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "networkx": "3.7",
+    "ortools": "9.15.6755",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39"
+  },
+  "counts": {
+    "train": 494000,
+    "supervised": 20000,
+    "eval": 3900
+  },
+  "build_minutes": 28.7,
+  "hard_failures": [],
+  "eval_overlap_with_training": 0,
+  "regimes_with_unavoidable_overlap": {
+    "WS_b0.0": 100
+  },
+  "local_verification_2026-12-15": {
+    "file_hashes": "97/97 match manifest",
+    "train_graphs_regenerated_on_windows_py3.12": "200 sampled, 0 mismatches (adjacency, signature, hash)",
+    "eval_covers_revalidated": "3900/3900 valid, size==opt, matching<=opt<=greedy, greedy recomputed",
+    "eval_train_disjointness_recomputed": "0 leaked; WS_b0.0 overlaps by construction (one graph per n)"
+  },
+  "notes": [
+    "ER_n160: 98/100 and ER_n80: 4/100 not proven optimal within 10 s; ratios there use the best found cover and the CP-SAT lower bound is stored (robustness only).",
+    "Greedy max-degree is already within 0.3-9% of optimal on eval (opt/greedy 0.91-0.997); so the gap a learned policy can close is small; the pilot (Phase 4) must check that regime differences and forgetting are still measurable at this resolution (gate G2).",
+    "config_hash (all four config files) was 524ee1a272624463 at build time; it changes when any other config changes. The pools depend only on families.yaml: verify with families_hash."
+  ],
+  "families_hash": "baf27f8a5c9ee56b"
+}

@@ -1,0 +1,1 @@
+{"roots": ["/kaggle/input/datasets/USER/cgrl-pools/cgrl-pools", "/kaggle/working/extra-pools"], "threads": 1, "kind": "check", "seed": 900, "budget": 500000, "c": 10.0, "method": "M1", "p1_order": ["ER", "BA", "WS_b0.0", "SBM", "GRID_d0.0"]}

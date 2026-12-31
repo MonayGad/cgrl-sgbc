@@ -1,0 +1,15 @@
+........................................................................ [ 38%]
+........................................................................ [ 77%]
+.........................................                                [100%]
+=============================== warnings summary ===============================
+tests/test_engine.py: 601 warnings
+  /usr/local/lib/python3.13/dist-packages/torch_geometric/inspector.py:433: DeprecationWarning: Failing to pass a value to the 'type_params' parameter of 'typing._eval_type' is deprecated, as it leads to incorrect behaviour when calling typing._eval_type on a stringified annotation that references a PEP 695 type parameter. It will be disallowed in Python 3.15.
+    return typing._eval_type(value, _globals, None)  # type: ignore
+
+tests/test_gpu.py::test_checkpoint_resume_on_cuda[M1]
+  /kaggle/tmp/cgrl-code/tests/test_gpu.py:124: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+    diff = max(float((p - q).abs().max()) for p, q in zip(full.policy.parameters(), b.policy.parameters()))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+185 passed, 602 warnings in 863.70s (0:14:23)

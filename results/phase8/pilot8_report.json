@@ -1,0 +1,110 @@
+{
+ "env": {
+  "commit": "8250dad4de8f576b9c5b782df99bf97838e6ac34",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "python": "3.13.16"
+ },
+ "preflight": {
+  "files_needed": 35,
+  "missing": [],
+  "ok": true
+ },
+ "c1_digests": {
+  "C1_BA_heavy": "6b1263977d236da8c4f0a74b824554efbd62226457d5046c25188898a6f518c0",
+  "C1_ER_community": "f7f4f053b9c9a3914d64559ec7d10c1b38fe80ae9dba402233e45e7b94f10fa1",
+  "C1_GRID_hub_expensive": "79faa268dad3b3d6f899e45644f468b2ca0760f5cb26b38019f83c2c90a4b655",
+  "C1_SBM_heavy": "cbe64c167e20d9b39c705d17248ddef57af36d9570497e80dfcbb5a6b5ee4129",
+  "C1_WS_random": "682002382c92071b0ad76348568b2cf2cca8c0173c35bc8cdf9b5170f091bd90"
+ },
+ "c1_digests_match": true,
+ "short_problems": [],
+ "timing_missing": [],
+ "costs_seconds": {
+  "ft_abrupt": 511.8670208454132,
+  "other_abrupt": 528.6568760871887,
+  "bc_abrupt": 630.671403169632,
+  "sgbc_abrupt": 647.1017475128174,
+  "ft_P3": 494.9067077636719,
+  "other_P3": 507.46467328071594,
+  "bc_P3": 603.943372964859,
+  "sgbc_P3": 649.4266908168793,
+  "ft_C1": 517.4322299957275,
+  "other_C1": 535.7391774654388,
+  "bc_C1": 629.5089294910431,
+  "sgbc_C1": 611.252858877182,
+  "joint": 474.0669057369232,
+  "sup": 18.82670307159424
+ },
+ "resume": {
+  "first_session_done": 4,
+  "first_all_done": false,
+  "second_all_done": true,
+  "second_finished_this_session": 2,
+  "ok": true
+ },
+ "disk": {
+  "free_gb": 20.8,
+  "output_mb": 105.8
+ },
+ "projected_hours_per_shard": [
+  9.06,
+  9.06,
+  9.04,
+  9.04,
+  9.04,
+  9.04
+ ],
+ "ckpt_mb_per_job": 0.65,
+ "projected_output_mb_per_shard": 160.0,
+ "shards_sha256_job_ids": "1b358c818dac11e3133e65ad9f909b0e619ed9e9a0afee56672c9e704f8f8d66",
+ "mps_trial": {
+  "start": {
+   "started": true,
+   "CUDA_MPS_PIPE_DIRECTORY": "/kaggle/working/mps8/daemon/pipe",
+   "CUDA_MPS_LOG_DIRECTORY": "/kaggle/working/mps8/daemon/log"
+  },
+  "configs": {
+   "no_mps_2": {
+    "seconds": 242.6,
+    "all_done": true,
+    "failed": []
+   },
+   "mps_2": {
+    "seconds": 228.6,
+    "all_done": true,
+    "failed": []
+   },
+   "mps_3": {
+    "seconds": 214.4,
+    "all_done": true,
+    "failed": []
+   }
+  },
+  "identical": {
+   "mps_2": true,
+   "mps_3": true
+  },
+  "use": false,
+  "per_gpu": 2,
+  "speedup": 1.132,
+  "best": "mps_3"
+ },
+ "run": {
+  "mps": false,
+  "per_gpu": 2
+ },
+ "sessions_per_shard": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "ok": true
+}

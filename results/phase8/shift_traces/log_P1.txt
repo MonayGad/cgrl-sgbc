@@ -1,0 +1,1 @@
+P1 checks: 282 | seconds: 305 | {"same_detections": true, "tau_difference": 0.0, "largest_p_difference": 0.0, "reproduced": true, "detections_record": [229376, 532480, 1032192, 1531904, 2023424], "torch_record": "2.11.0+cu130", "torch_repeat": "2.11.0+cu130"}

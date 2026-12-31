@@ -1,0 +1,36 @@
+# Written by the Phase 7 tuning code. Read-only for the rest of the project.
+values:
+  M1:
+    ppo.lr: 0.003
+  M2:
+    ppo.lr: 0.001
+  M3:
+    ewc.lambda: 1000.0
+  M4:
+    snp.alpha: 0.95
+  M5:
+    upgd.sigma: 0.01
+  M6:
+    frog.head_lr: 0.0001
+  M7:
+    bc.lambda0: 1.0
+  M8:
+    bc.lambda0: 0.1
+  M9:
+    detector.threshold_sigma: 1.0
+    bc.lambda0: 1.0
+  M10:
+    ppo.lr: 0.003
+  M11:
+    bc.lambda0: 0.01
+  M12:
+    bc.lambda0: 10.0
+  M13:
+    bc.lambda0: 1.0
+  M14:
+    bc.lambda0: 0.1
+    frog.head_lr: 0.0001
+g3_triggered: true
+decided_by: cgrl/tuning/plan.py (Phase 7, results/tuning/TUNING_SPEC.md)
+ablations: A1-A5 inherit M11's bc.lambda0
+code_commit: 85cdb49ad6241e3e58c25c0af63ebded19925796

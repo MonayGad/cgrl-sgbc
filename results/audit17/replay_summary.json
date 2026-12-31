@@ -1,0 +1,248 @@
+{
+ "LONG|calibration|100000": {
+  "det": 360.0,
+  "ch": 360.0,
+  "delay": 19820.088888888888,
+  "fa": 10.614113729508198
+ },
+ "LONG|calibration+floor|100000": {
+  "det": 360.0,
+  "ch": 360.0,
+  "delay": 22710.044444444444,
+  "fa": 5.1282872267759565
+ },
+ "LONG|frozen|100000": {
+  "det": 360.0,
+  "ch": 360.0,
+  "delay": 24234.666666666668,
+  "fa": 0.35753927595628415
+ },
+ "P1|calibration|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 18295.466666666667,
+  "fa": 10.592768101092895
+ },
+ "P1|calibration+floor|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 22801.066666666666,
+  "fa": 5.25636099726776
+ },
+ "P1|frozen|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24166.4,
+  "fa": 0.40023053278688525
+ },
+ "P2|calibration|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 21162.666666666668,
+  "fa": 9.765625
+ },
+ "P2|calibration+floor|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 23756.8,
+  "fa": 1.0672814207650274
+ },
+ "P2|frozen|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24302.933333333334,
+  "fa": 0.3468664617486339
+ },
+ "P3|calibration|40000": {
+  "n": 48.266666666666666,
+  "lo": 45.0,
+  "hi": 50.0
+ },
+ "P3|calibration|100000": {
+  "n": 44.86666666666667,
+  "lo": 43.0,
+  "hi": 48.0
+ },
+ "P3|calibration+floor|40000": {
+  "n": 47.53333333333333,
+  "lo": 42.0,
+  "hi": 53.0
+ },
+ "P3|calibration+floor|100000": {
+  "n": 42.13333333333333,
+  "lo": 38.0,
+  "hi": 44.0
+ },
+ "P3|frozen|40000": {
+  "n": 38.666666666666664,
+  "lo": 35.0,
+  "hi": 42.0
+ },
+ "P3|frozen|100000": {
+  "n": 36.0,
+  "lo": 32.0,
+  "hi": 40.0
+ },
+ "P4|calibration|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 23893.333333333332,
+  "fa": 0.6136868169398907
+ },
+ "P4|calibration+floor|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24439.466666666667,
+  "fa": 0.0
+ },
+ "P4|frozen|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24439.466666666667,
+  "fa": 0.0
+ },
+ "SIZE_n160_500|calibration|100000": {
+  "det": 44.0,
+  "ch": 60.0,
+  "delay": 26624.0,
+  "fa": 6.136868169398907
+ },
+ "SIZE_n160_500|calibration+floor|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24576.0,
+  "fa": 0.18677424863387979
+ },
+ "SIZE_n160_500|frozen|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24302.933333333334,
+  "fa": 0.10672814207650273
+ },
+ "SIZE_n40_120|calibration|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 19933.866666666665,
+  "fa": 8.991845969945356
+ },
+ "SIZE_n40_120|calibration+floor|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 22664.533333333333,
+  "fa": 1.8143784153005464
+ },
+ "SIZE_n40_120|frozen|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24576.0,
+  "fa": 0.21345628415300547
+ },
+ "SIZE_n80_250|calibration|100000": {
+  "det": 55.0,
+  "ch": 60.0,
+  "delay": 18469.236363636363,
+  "fa": 9.20530225409836
+ },
+ "SIZE_n80_250|calibration+floor|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 23756.8,
+  "fa": 0.6937329234972678
+ },
+ "SIZE_n80_250|frozen|100000": {
+  "det": 60.0,
+  "ch": 60.0,
+  "delay": 24576.0,
+  "fa": 0.026682035519125683
+ },
+ "STAT_BA|calibration|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_BA|calibration+floor|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_BA|frozen|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_ER|calibration|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_ER|calibration+floor|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_ER|frozen|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_GRID|calibration|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_GRID|calibration+floor|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_GRID|frozen|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_SBM|calibration|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_SBM|calibration+floor|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_SBM|frozen|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_WS|calibration|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_WS|calibration+floor|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ },
+ "STAT_WS|frozen|100000": {
+  "det": 0.0,
+  "ch": 0.0,
+  "delay": null,
+  "fa": 0.0
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "case": "A",
+ "action": "continue the plan unchanged",
+ "run3": "fallback run made, not used (sealed file not opened)",
+ "C1": {
+  "C1": "run in Stage 2",
+  "reason": "run 4 (FT-GNN, C1) forgets: Delta CI above 0 in at least one regime"
+ }
+}

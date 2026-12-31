@@ -1,0 +1,60 @@
+# Shared by every method. Methods may override ONLY the parameter they tune
+# (methods.yaml) and nothing else.
+
+budget_per_regime: 500000      # environment transitions; confirmed in the pilot (Phase 4).
+                               # Allowed values after the pilot: 500000 or 1000000, same for all.
+
+env:
+  n_envs: 512
+  n_max: 60
+  reward_per_step: -1.0
+
+model:
+  encoder: gin_dense           # or mlp_node (per-method)
+  hidden: 64
+  layers: 3
+  layernorm: true
+  node_features: [selected, residual_degree, degree, valid]
+  mlp_extra_features: [clustering, mean_nbr_residual_degree, max_nbr_residual_degree, uncovered_2hop]
+  param_match_tolerance: 0.10  # MLP encoder width chosen to match GIN params within +-10%
+
+ppo:
+  rollout_len: 16
+  epochs: 4
+  minibatches: 4
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  clip: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  gamma: 1.0
+  gae_lambda: 0.95
+  value_scale: 60.0
+  max_grad_norm: 0.5
+
+evaluation:
+  every: 100000                # transitions
+  dense_after_change: {every: 25000, window: 200000}
+  graphs_per_regime: 100
+  decoding: greedy
+
+bc:                            # shared by every BC-type method
+  buffer_per_regime: 2000
+  candidate_reservoir: 10000   # saved by Stage 1 experts
+  end_of_regime_window: 50000  # transitions; used by M13
+  minibatch: 512
+  loss_scale_c: null           # set in the pilot: makes BC and PPO losses the same order at init
+
+sgbc:
+  window: 512
+  prototype_size: 512
+  calibration_transitions: 100000
+  tau_quantile: 0.99
+  consecutive: 3
+  max_regimes: 10
+  descriptor: combined         # combined | degree_clustering | spectral (ablations)
+  g: null                      # fixed in Phase 6 by the pre-registered rule
+  # Amendment 4, ablation A5 only: fixed standardization of the 3 cost statistics (mean log cost,
+  # std log cost, corr(degree, cost)); cgrl.pilot.c1pools.cost_norm_reference, 5 topologies x 6
+  # patterns x first 2,000 training graphs each
+  cost_norm: {mean: [-0.021342, 0.443682, -0.020174], std: [0.118825, 0.319829, 0.498357]}

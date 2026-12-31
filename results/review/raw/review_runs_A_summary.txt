@@ -1,0 +1,22 @@
+{
+ "env": {
+  "commit": "0b51e5a6b79f88aedf6be6380d56cbedbaa7229c",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "python": "3.13.16"
+ },
+ "summary": {
+  "complete": true,
+  "part": "A",
+  "stage": "all",
+  "jobs": 111,
+  "remaining": 0,
+  "failed": [],
+  "lam15": 0.01
+ },
+ "repeats": {}
+}
